@@ -1,0 +1,132 @@
+{
+  "output_dir": "output",
+  "whisper_model": "small.en",
+  "language": "en",
+  "vocab": "chat, bro, W, L, GTA 6",
+  "stream_quality": "1080p60,1080p,720p60,720p,best",
+  "segment_seconds": 30,
+  "window_seconds": 270,
+  "step_seconds": 180,
+  "min_score": 80,
+  "clip_min_seconds": 12,
+  "clip_max_seconds": 40,
+  "claude_model": "",
+  "censor_swears": true,
+  "swear_words": [
+    "fuck",
+    "fucking",
+    "fucked",
+    "shit",
+    "bitch",
+    "nigga",
+    "nigger",
+    "cunt",
+    "dick",
+    "pussy",
+    "motherfucker",
+    "asshole"
+  ],
+  "caption": {
+    "font": "Montserrat Black",
+    "size": 100,
+    "uppercase": true,
+    "max_words": 3,
+    "max_chars": 13,
+    "color": "#FFFFFF",
+    "highlight": "#FFD60A",
+    "outline_color": "#000000",
+    "outline": 8,
+    "shadow": 4,
+    "pop": true
+  },
+  "hook": {
+    "font_file": "TikTokSans-SemiBold.ttf",
+    "size": 58,
+    "max_width": 900,
+    "style": "white",
+    "seconds": 0,
+    "emoji_fonts": [
+      "AppleColorEmoji.ttf",
+      "seguiemj.ttf",
+      "C:/Windows/Fonts/seguiemj.ttf"
+    ]
+  },
+  "default_layout": "fit",
+  "layouts": {
+    "fit": {
+      "type": "blurfit",
+      "description": "Whole 16:9 frame in the middle with a blurred copy behind it. Safe for anything.",
+      "hook_y": 380,
+      "caption_y": 1400
+    },
+    "center": {
+      "type": "center",
+      "description": "Full-screen vertical crop of the middle of the frame. Use when the streamer's camera fills the whole screen (Just Chatting / IRL).",
+      "center_x": 0.5,
+      "hook_y": 170,
+      "caption_y": 1320
+    },
+    "facecam_top": {
+      "type": "stack",
+      "description": "Streamer's webcam on top, gameplay below. Use when the webcam is visible in a corner over the game. Adjust the crop boxes for your streamer.",
+      "top": [
+        0.125,
+        0.64,
+        0.25,
+        0.36
+      ],
+      "bottom": [
+        0.18,
+        0.0,
+        0.82,
+        1.0
+      ],
+      "top_height": 876,
+      "hook_y": 761,
+      "caption_y": 1176
+    },
+    "split_lr": {
+      "type": "stack",
+      "description": "Two cameras side by side (Ome.tv / Omegle). Streamer (right half) on top, stranger (left half) on bottom.",
+      "top": [
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "bottom": [
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "top_height": 960,
+      "hook_y": 845,
+      "caption_y": 1260
+    }
+  },
+  "layout_mode": "auto",
+  "force_layout": {},
+  "auto": {
+    "samples": 10,
+    "min_share": 0.5,
+    "small_face": 0.085,
+    "cam_height": 760,
+    "cam_zoom": 3.6,
+    "face_y": 0.42,
+    "split_streamer_side": "right"
+  },
+  "loud_db": 6,
+  "chat_ratio": 2.5,
+  "loudnorm": true,
+  "intro_sfx": {
+    "file": "sfx/discord_join.m4a",
+    "volume_db": -4
+  },
+  "music": {
+    "dir": "music",
+    "volume_db": -9,
+    "duck": true,
+    "fade_out": 1.5
+  }
+}
